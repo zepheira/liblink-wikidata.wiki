@@ -79,7 +79,7 @@ If you are a student and interested in working on Library.Link Network as part o
 
 ### Guidelines & requirements
 
-Potential candidates should browse key projects pybibframe and bibframe, and if possible install and test the code. Peruse any issues on those projects as well.
+Potential candidates should browse key projects [pybibframe](https://github.com/zepheira/pybibframe) and [bibframe](https://github.com/zepheira/bibframe), and if possible install and test the code. Peruse any issues on those projects as well.
 
 #### Basic requirements
 
@@ -105,3 +105,11 @@ General understanding of any of these:
 ## Acknowledgments
 
 Format and some introductory content taken from [AppImageKit Ideas Page](https://github.com/probonopd/AppImageKit/wiki/GSoC-2017-Ideas)
+
+## etc.
+
+### Why does your org want to participate in Google Summer of Code?
+
+The project of connecting Libraries' rich media, cultural, research and media metadata to the Web is one that promises great benefits for society, but one that also requires early collaboration between the library informatics and general informatics spheres. We believe that the tools and data made available through the Library.Link Network presents a great opportunity for students to gain experience in big data and smart data processing in a pragmatic, immediately-applicable context. We are also excited about the potential to engage students with their fresh perspectives, regardless of their library systems experience. We see significant benefits for all parties in this.
+
+
