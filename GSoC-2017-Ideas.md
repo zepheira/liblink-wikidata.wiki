@@ -6,6 +6,8 @@ This page lists the [Library.Link](http://Library.Link) project ideas for [Googl
 
 Libraries are publicly funded entities with rich resources to offer their communities. A primary factor in funding for libraries is their ability to show that these resources are actually used to forge connections with users. Today such users seek books, movies, and other information resources through search engines, mobile applications and Web-based services. Libraries are largely invisible in such places due to outdated technical infrastructure. On the other hand, the history of information management in libraries  goes back to the 60s, and libraries happen to have some of the highest quality metadata in existence about content, media and more.
 
+![The Library.Link Network Logo](http://gonzaga.ogbuji.net/~uche/zepheira/2017/lln-logo-851.jpg)
+
 Library.Link is a collaboration among library service providers, led by Zepheira, to provide solutions which make library resources visible through Web applications, including search engines. The basis of this project is in open-source projects, including pybibframe (BIBFRAME is a Web-friendly format that's been developed for Library resources). The output of this work, called the Library.Link Network, in its first year (2016) published 100 million+ heavily cross-linked Web pages representing information from the catalogs of 2000+ libraries in 8 countries, including from 28 US states with 3 statewide implementations.
 
 ![Library.Link Network Flow](http://library.link/img/flow2.png "Library.Link Network Flow")
